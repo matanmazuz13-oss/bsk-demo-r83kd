@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@700&family=Heebo:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"בית של קפה","alternateName":"Bait Shel Coffee – Patisserie & Roastery","description":"בית קפה קונדיטוריה משפחתי: מאפים בעבודת יד וקפה בתערובות שלנו","address":{"@type":"PostalAddress","streetAddress":"דרך הגליל 46","addressLocality":"ראש פינה","addressCountry":"IL"},"geo":{"@type":"GeoCoordinates","latitude":32.9696598,"longitude":35.5496821},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Sunday","Monday","Tuesday","Wednesday","Thursday"],"opens":"07:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"07:00","closes":"15:00"}],"image":"images/pastry-tray.webp"}
+{"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"בית של קפה","alternateName":"Bait Shel Coffee – Patisserie & Roastery","description":"בית קפה קונדיטוריה משפחתי: מאפים בעבודת יד וקפה בתערובות שלנו","address":{"@type":"PostalAddress","streetAddress":"דרך הגליל 46","addressLocality":"ראש פינה","addressCountry":"IL"},"acceptsReservations":true,"paymentAccepted":"Credit Card, Debit Card, NFC mobile payments","amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Wheelchair-accessible entrance","value":true},{"@type":"LocationFeatureSpecification","name":"Wheelchair-accessible seating","value":true},{"@type":"LocationFeatureSpecification","name":"Free Wi-Fi","value":true},{"@type":"LocationFeatureSpecification","name":"Free parking lot","value":true},{"@type":"LocationFeatureSpecification","name":"Free street parking","value":true},{"@type":"LocationFeatureSpecification","name":"Outdoor seating","value":true},{"@type":"LocationFeatureSpecification","name":"Dogs allowed outside","value":true},{"@type":"LocationFeatureSpecification","name":"Good for kids","value":true},{"@type":"LocationFeatureSpecification","name":"Table service","value":true},{"@type":"LocationFeatureSpecification","name":"Takeaway","value":true},{"@type":"LocationFeatureSpecification","name":"Bar on site","value":true}],"geo":{"@type":"GeoCoordinates","latitude":32.9696598,"longitude":35.5496821},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Sunday","Monday","Tuesday","Wednesday","Thursday"],"opens":"07:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"07:00","closes":"15:00"}],"image":"images/pastry-tray.webp"}
 </script>
 <style>
 /* VOICE  a family patisserie & roastery on the Galilee road: warm, generous photos, calm type
@@ -244,6 +244,11 @@ textarea{min-height:92px;resize:vertical}
 .hours li.today b{font-weight:700}
 .note{font-size:13.5px;color:var(--soft)}
 .links{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.perks{margin-top:18px;background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:24px}
+.perks h3{font-size:20px;margin-bottom:14px}
+.perks ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.perks li{display:inline-flex;align-items:center;gap:8px;padding:9px 16px 9px 14px;border-radius:999px;background:color-mix(in srgb,var(--accent) 7%,transparent);border:1px solid color-mix(in srgb,var(--accent) 20%,transparent);font-weight:500;font-size:15.5px}
+.perks svg{width:20px;height:20px;flex:none;color:var(--accent)}
 .links .btn{min-height:42px;padding:8px 16px;font-size:15px}
 .toast{position:fixed;bottom:24px;left:50%;translate:-50% 20px;background:var(--brand-d);color:var(--cream);padding:12px 20px;border-radius:999px;opacity:0;pointer-events:none;transition:.3s;z-index:90}
 .toast.show{opacity:1;translate:-50% 0}
@@ -501,7 +506,7 @@ footer .cols{grid-template-columns:minmax(0,1fr)}
   <div class="wrap">
     <a class="qi" href="#visit"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span><small id="qStatus">שעות פתיחה</small><b id="qHours">07:00–18:00</b></span></a>
     <a class="qi" href="https://maps.app.goo.gl/dfF8oz6YPuX3cCUS9" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span><small>כתובת</small><b>דרך הגליל 46, ראש פינה</b></span></a>
-    <a class="qi" href="#table"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6z"/><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H16M8 3c-1 1.5 1 2.5 0 4M12 3c-1 1.5 1 2.5 0 4"/></svg></span><span><small>הקפה שלנו</small><b>תערובות שלנו</b></span></a>
+    <a class="qi" href="#visit"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="4"/><path d="M10 17V7.5h3.2a3 3 0 0 1 0 6H10"/></svg></span><span><small>חניה</small><b>חינם, מגרש וברחוב</b></span></a>
     <a class="qi" href="#order"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17c1.5-6 5-9.5 9-9.5s7.5 3.5 9 9.5c-2 .8-4.5-.6-6 .6-1.5-1.8-4.5-1.8-6 0-1.5-1.2-4 .2-6-.6z"/><path d="M9 17.6c.3-3.6 1.3-6.6 3-8.6M15 17.6c-.3-3.6-1.3-6.6-3-8.6"/></svg></span><span><small>מהקונדיטוריה</small><b>הזמנות לאירועים</b></span></a>
   </div>
 </div>
@@ -521,7 +526,7 @@ footer .cols{grid-template-columns:minmax(0,1fr)}
         <li>מאפים ועוגות בעבודת יד, טריים מהתנור כל בוקר</li>
         <li>קפה בתערובות שהרכבנו בעצמנו</li>
         <li>קראנצ'ים, ביסקוטי ועוגות ארוזים – לקחת הביתה</li>
-        <li>ישיבה בפנים, ובחצר מול חזית האבן והקשתות</li>
+        <li>ישיבה בפנים ובחצר מול חזית האבן, עם שירות לשולחן</li>
       </ul>
       <p class="sign">בואו להרגיש בבית!</p>
     </div>
@@ -613,7 +618,7 @@ footer .cols{grid-template-columns:minmax(0,1fr)}
         <div class="seg"><small>מקום</small><b>בפנים ובחצר</b></div>
         <a class="btn gold" href="https://maps.app.goo.gl/dfF8oz6YPuX3cCUS9" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l18-8-8 18-2-8z"/></svg>ניווט</a>
       </div>
-      <p class="hint">לא צריך להזמין מקום – פשוט באים. להזמנות מהקונדיטוריה <a href="#order" style="color:#fff">מלאו את הטופס</a>.</p>
+      <p class="hint">אפשר פשוט לבוא, ואפשר גם <a data-wa="היי בית של קפה, אשמח לשמור שולחן ל־__ אנשים, ביום __ בשעה __" href="#" target="_blank" rel="noopener" style="color:#fff">לשמור שולחן בוואטסאפ</a>. להזמנות מהקונדיטוריה <a href="#order" style="color:#fff">מלאו את הטופס</a>.</p>
     </div>
     <div class="visit3">
       <section>
@@ -623,6 +628,7 @@ footer .cols{grid-template-columns:minmax(0,1fr)}
       <section>
         <h3>איך מגיעים</h3>
         <p style="font-weight:700">דרך הגליל 46, ראש פינה</p>
+        <p class="note" style="margin-top:4px">חניה חינם במגרש ולאורך הרחוב, יש בשפע.</p>
         <div class="links">
           <a class="btn ghost" href="https://maps.app.goo.gl/dfF8oz6YPuX3cCUS9" target="_blank" rel="noopener">גוגל מפות</a>
           <a class="btn ghost" href="https://waze.com/ul?ll=32.9696598,35.5496821&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
@@ -633,6 +639,21 @@ footer .cols{grid-template-columns:minmax(0,1fr)}
         <h3>על המפה</h3>
         <iframe title="מפה – בית של קפה, דרך הגליל 46, ראש פינה" src="https://www.google.com/maps/embed?pb=!1m16!1m11!1m3!1d3!2d35.5496821!3d32.969659799999995!2m2!1f0!2f90!3m2!1i1024!2i768!4f75!3m3!1m2!1s0x151c230f6c8957db%3A0x960be0db356cffe8!2z15HXmdeqINep15wg16fXpNeU!4v1796759925685" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
       </section>
+    </div>
+    <div class="perks">
+      <h3>כדאי לדעת</h3>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="4" r="1.7"/><path d="M11 7.5v6h5.5l2 5.5"/><path d="M11 10.5h5"/><path d="M8 10.8a5.6 5.6 0 1 0 7.6 7.2"/></svg>נגיש לכיסאות גלגלים</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="4"/><path d="M10 17V7.5h3.2a3 3 0 0 1 0 6H10"/></svg>חניה חינם, בשפע</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 9.2a14 14 0 0 1 19 0M5.6 12.6a9.4 9.4 0 0 1 12.8 0M8.7 16a4.8 4.8 0 0 1 6.6 0"/><circle cx="12" cy="19.3" r=".9" fill="currentColor"/></svg>Wi‑Fi חינם</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8.5" r="5.5"/><path d="M11 14l1 1.6 1-1.6M12 15.6c-.8 1.6.8 2.6 0 5"/></svg>מתאים לילדים</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6.5" cy="10.5" r="1.8"/><circle cx="10" cy="6.5" r="1.8"/><circle cx="14" cy="6.5" r="1.8"/><circle cx="17.5" cy="10.5" r="1.8"/><path d="M8 17.2c0-3 2-5.2 4-5.2s4 2.2 4 5.2c0 2.2-2.2 2.4-4 1.7-1.8.7-4 .5-4-1.7z"/></svg>כלבים מוזמנים בחצר</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 18h17M5.5 18a6.5 6.5 0 0 1 13 0M12 11.5V9.5M10.2 9.5h3.6"/></svg>שירות לשולחן</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.2 8.5h11.6l-1.3 11.6a1 1 0 0 1-1 .9H8.5a1 1 0 0 1-1-.9z"/><path d="M5 8.5h14M8.2 8.5l.7-3.5h6.2l.7 3.5"/></svg>טייק אווי</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h8l-.4 5a3.6 3.6 0 0 1-7.2 0z"/><path d="M12 11.6V20M8.6 20h6.8"/></svg>בר ומשקאות אלכוהוליים</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h3"/></svg>אשראי ותשלום בנייד</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M9 15.2l2 2 4-4"/></svg>אפשר לשמור שולחן</li>
+      </ul>
     </div>
   </div>
 </section>
@@ -647,11 +668,16 @@ footer .cols{grid-template-columns:minmax(0,1fr)}
       <a class="btn ghost" style="margin-top:22px" data-wa="היי בית של קפה, יש לי שאלה:" href="#" target="_blank" rel="noopener">שאלה בוואטסאפ</a>
     </div>
     <div>
-      <details open><summary>צריך להזמין מקום מראש?</summary><p>לא. בית של קפה הוא בית קפה – פשוט באים, בוחרים מאפה מהוויטרינה ומתיישבים, בפנים או בחצר.</p></details>
+      <details open><summary>צריך להזמין מקום מראש?</summary><p>לא חייבים – אפשר פשוט לבוא, לבחור מאפה מהוויטרינה ולהתיישב, בפנים או בחצר. רוצים להיות בטוחים שמחכה לכם שולחן? אפשר לשמור מקום מראש בוואטסאפ.</p></details>
       <details><summary>אפשר להזמין מגשי מאפים או עוגות לאירוע?</summary><p>כן. מלאו את טופס ההזמנות בעמוד, שנפתח כהודעת וואטסאפ מוכנה, ונחזור אליכם עם הצעה ומועד איסוף.</p></details>
       <details><summary>מה זה "קפה בתערובות שלנו"?</summary><p>את תערובות הקפה בחרנו והרכבנו בעצמנו, והן נטחנות טריות לפני כל כוס – אספרסו, הפוך, קר ועוד.</p></details>
       <details><summary>אפשר לקחת מאפים ועוגות הביתה?</summary><p>בטח. קראנצ'ים, ביסקוטי ועוגות מחכים ארוזים ליד הדלפק, ואפשר לארוז כל מאפה מהוויטרינה.</p></details>
       <details><summary>יש מקום לשבת בחוץ?</summary><p>כן, יש חצר עם שולחנות מול חזית האבן והקשתות, וגם ישיבה בפנים ליד קיר האבן.</p></details>
+      <details><summary>יש חניה?</summary><p>כן, וחינם: יש מגרש חניה וגם חניה לאורך הרחוב, ובדרך כלל יש מקום בשפע.</p></details>
+      <details><summary>המקום נגיש לכיסאות גלגלים?</summary><p>כן. הכניסה נגישה, ויש מקומות ישיבה נגישים.</p></details>
+      <details><summary>אפשר להגיע עם ילדים או עם הכלב?</summary><p>בשמחה. המקום מתאים לילדים, וכלבים מוזמנים לשבת איתכם בחצר.</p></details>
+      <details><summary>יש Wi‑Fi?</summary><p>כן, Wi‑Fi חינם. האווירה רגועה ונעימה, ומקום טוב לשבת גם לבד עם קפה ומאפה.</p></details>
+      <details><summary>איך אפשר לשלם?</summary><p>בכרטיסי אשראי ובכרטיסי חיוב, וגם בתשלום בנייד בקירוב.</p></details>
       <details><summary>מה שעות הפתיחה?</summary><p>ראשון עד חמישי 07:00–18:00, שישי 07:00–15:00, שבת סגור.</p></details>
     </div>
   </div>
@@ -733,8 +759,9 @@ footer .cols{grid-template-columns:minmax(0,1fr)}
   <div class="sheet">
     <h2 id="stH">הצהרת נגישות</h2>
     <p>אנחנו בבית של קפה רוצים שכל אחד ואחת יוכלו להשתמש באתר בנוחות. האתר נבנה עם ניווט במקלדת, טקסט חלופי לתמונות, ניגודיות צבעים ברורה, ותפריט נגישות להגדלת טקסט, הגברת ניגודיות, הדגשת קישורים ועצירת אנימציות.</p>
+    <p><b>נגישות בבית הקפה:</b> הכניסה נגישה לכיסאות גלגלים, ויש מקומות ישיבה נגישים.</p>
     <p>נתקלתם בבעיה או בתוכן שאינו נגיש? נשמח לשמוע ולתקן – כתבו לנו או ספרו לנו בדלפק.</p>
-    <p class="note">נוסח ראשוני. לפני העלייה לאוויר יש להשלים את פרטי רכז הנגישות ואת הסדרי הנגישות בבית הקפה עצמו.</p>
+    <p class="note">נוסח ראשוני. לפני העלייה לאוויר יש להשלים את פרטי רכז הנגישות.</p>
     <button class="btn brand-b" id="stX" style="margin-top:18px">סגירה</button>
   </div>
 </div>
@@ -933,7 +960,7 @@ footer .cols{grid-template-columns:minmax(0,1fr)}
   const RV = [
     ['.quick .qi','',1], ['.band h2','',0], ['.lead','',0], ['.thead p','',0], ['.ticks li','',1], ['.sign','',0],
     ['.media .main','rv-r',0], ['.media .float','rv-pop',0], ['.pillars .head p','',0], ['.pillar','',1], ['.card','',1], ['.daily','',0],
-    ['.strip button','rv-l',1], ['.evform','',0], ['.bar','rv-pop',0], ['.book2 .hint','',0], ['.visit3 > section','',1],
+    ['.strip button','rv-l',1], ['.evform','',0], ['.bar','rv-pop',0], ['.book2 .hint','',0], ['.visit3 > section','',1], ['.perks li','rv-pop',1],
     ['#faq details','',1], ['#faq .btn','',0], ['.closing p','',0], ['.closing .row','',0], ['footer .cols > div','',1]
   ];
   const rvObs = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { const t = en.target; t.classList.add('in'); rvObs.unobserve(t); setTimeout(() => t.classList.add('done'), 1000 + (parseFloat(t.style.getPropertyValue('--d')) || 0) * 1000); } }), {threshold:.12, rootMargin:'0px 0px -6% 0px'});
