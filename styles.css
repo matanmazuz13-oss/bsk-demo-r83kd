@@ -306,3 +306,13 @@ h3 { font-size: 1.45rem; margin-bottom: .5rem; }
 .card-media.photo { padding: 0; overflow: hidden; background: var(--sand); }
 .card-media.photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .card-media.croissants img { transform: scale(2.1); transform-origin: 62% 17%; }
+
+/* Gallery v2: 8 photos */
+.gallery-grid { grid-template-rows: none; grid-auto-rows: 240px; }
+.g-wide { grid-column: span 2; }
+@media (max-width: 980px) {
+  .gallery-grid { grid-template-rows: none; grid-auto-rows: 200px; }
+}
+@media (max-width: 560px) {
+  .g-wide { grid-column: auto; }
+}
