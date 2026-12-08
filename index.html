@@ -12,7 +12,8 @@
 <meta property="og:description" content="בית קפה קונדיטוריה משפחתי. מאפים בעבודת יד, קפה בתערובות שלנו. דרך הגליל 46, ראש פינה.">
 <meta property="og:image" content="images/pastry-tray.webp">
 <meta property="og:locale" content="he_IL">
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%233a2a20%27/%3E%3Cg%20transform%3D%27translate%280%2015%29%27%20fill%3D%27%23e3b16c%27%20stroke%3D%27%233a2a20%27%20stroke-width%3D%271.6%27%3E%3Cellipse%20cx%3D%277%27%20cy%3D%2725%27%20rx%3D%274.2%27%20ry%3D%273.2%27%20transform%3D%27rotate%28-35%207%2025%29%27/%3E%3Cellipse%20cx%3D%2757%27%20cy%3D%2725%27%20rx%3D%274.2%27%20ry%3D%273.2%27%20transform%3D%27rotate%2835%2057%2025%29%27/%3E%3Cellipse%20cx%3D%2714%27%20cy%3D%2721%27%20rx%3D%276%27%20ry%3D%276.6%27%20transform%3D%27rotate%28-30%2014%2021%29%27/%3E%3Cellipse%20cx%3D%2750%27%20cy%3D%2721%27%20rx%3D%276%27%20ry%3D%276.6%27%20transform%3D%27rotate%2830%2050%2021%29%27/%3E%3Cellipse%20cx%3D%2722.5%27%20cy%3D%2717.5%27%20rx%3D%277.2%27%20ry%3D%279%27%20transform%3D%27rotate%28-16%2022.5%2017.5%29%27/%3E%3Cellipse%20cx%3D%2741.5%27%20cy%3D%2717.5%27%20rx%3D%277.2%27%20ry%3D%279%27%20transform%3D%27rotate%2816%2041.5%2017.5%29%27/%3E%3Cellipse%20cx%3D%2732%27%20cy%3D%2716%27%20rx%3D%278%27%20ry%3D%2711%27/%3E%3C/g%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@700&family=Heebo:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -24,7 +25,7 @@
    IDEA   the words on their own cup, "Patisserie & Roastery", become the spine: konditoria, coffee, home
    PICTURE a tray of pastries straight from the oven carries the hero; real photos of the place carry every section after it
    COLOUR espresso brown in wide bands (the basalt wall and dark wood), limestone cream ground, croissant caramel as the accent
-   TYPE   Heebo throughout, with a hand-drawn Amatic wordmark that echoes the logo on the cup
+   TYPE   Heebo throughout, the real logo (images/logo-*.webp), Amatic SC for hand-written accents
    LAYOUT editorial split sections that alternate photo/text, full-width bands, a visit desk at the end; phone gets a bottom action bar */
 :root{color-scheme:light dark;
 --bg:light-dark(#f6f0e6,#15110e);
@@ -59,18 +60,14 @@ img{max-width:100%;height:auto;display:block}
 .skip:focus{top:12px}
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 
-/* wordmark (echoes the croissant logo on the cup) */
-.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:inherit}
-.brand .cr{width:46px;height:23px;flex:none}
-.brand .bt{display:flex;flex-direction:column;line-height:1}
-.brand .bt b{font:700 34px/0.9 "Amatic SC",Heebo,sans-serif;letter-spacing:.01em}
-.brand .bt small{font-size:9.5px;letter-spacing:.24em;opacity:.85;margin-top:4px;direction:ltr;text-align:right}
+/* watermark: the croissant from the logo */
+.brand{display:inline-flex;align-items:center;text-decoration:none;color:inherit;flex:none}
+.brand img{display:block;height:66px;width:auto;margin-block:-8px}
+.brand-f img{height:auto;width:190px;margin:0}
 .top .btn .sm{display:none}
-@media(max-width:600px){.top .btn .lg{display:none}.top .btn .sm{display:inline}.brand .bt small{font-size:8px;letter-spacing:.12em;white-space:nowrap}}
-.hero-mark{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
-.hero-mark .cr{width:clamp(92px,9vw,128px);height:auto;filter:drop-shadow(0 4px 18px rgba(0,0,0,.4))}
-.hero-mark b{font:700 clamp(76px,9vw,124px)/.85 "Amatic SC",Heebo,sans-serif;letter-spacing:.01em;text-shadow:0 4px 24px rgba(0,0,0,.45)}
-.hero-mark small{font-size:clamp(12px,1.1vw,15px);letter-spacing:.34em;direction:ltr;opacity:.92}
+@media(max-width:600px){.top .btn .lg{display:none}.top .btn .sm{display:inline}}
+.hero-mark{display:flex;margin:0}
+.hero-mark img{display:block;width:clamp(240px,25vw,350px);height:auto;filter:drop-shadow(0 6px 26px rgba(0,0,0,.5))}
 
 /* liquid glass */
 .glass{--tint:rgba(255,255,255,.5);--txt:var(--ink);--edge:rgba(255,255,255,.95);--edge2:rgba(255,255,255,.5);--drop:0 8px 24px -6px rgba(30,20,10,.22),0 2px 6px -2px rgba(30,20,10,.12);position:relative;isolation:isolate;color:var(--txt);text-decoration:none;background:var(--tint);-webkit-backdrop-filter:blur(22px) saturate(190%) brightness(1.06);backdrop-filter:blur(22px) saturate(190%) brightness(1.06);border:0;box-shadow:inset 0 12px 18px -14px rgba(255,255,255,.55),inset 0 -10px 16px -14px rgba(255,255,255,.35),inset 0 0 0 .5px rgba(255,255,255,.18),var(--drop)}
@@ -280,16 +277,16 @@ footer .legal button{background:none;border:0;color:inherit;font:inherit;text-de
 
 /* a faint croissant rising from the bottom of each section */
 .mark{position:relative;overflow:hidden;isolation:isolate}
-.wm{--wm:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2032%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%233a2a20%27%20stroke-width%3D%27.7%27%3E%3Cellipse%20cx%3D%277%27%20cy%3D%2725%27%20rx%3D%274.2%27%20ry%3D%273.2%27%20transform%3D%27rotate%28-35%207%2025%29%27/%3E%3Cellipse%20cx%3D%2757%27%20cy%3D%2725%27%20rx%3D%274.2%27%20ry%3D%273.2%27%20transform%3D%27rotate%2835%2057%2025%29%27/%3E%3Cellipse%20cx%3D%2714%27%20cy%3D%2721%27%20rx%3D%276%27%20ry%3D%276.6%27%20transform%3D%27rotate%28-30%2014%2021%29%27/%3E%3Cellipse%20cx%3D%2750%27%20cy%3D%2721%27%20rx%3D%276%27%20ry%3D%276.6%27%20transform%3D%27rotate%2830%2050%2021%29%27/%3E%3Cellipse%20cx%3D%2722.5%27%20cy%3D%2717.5%27%20rx%3D%277.2%27%20ry%3D%279%27%20transform%3D%27rotate%28-16%2022.5%2017.5%29%27/%3E%3Cellipse%20cx%3D%2741.5%27%20cy%3D%2717.5%27%20rx%3D%277.2%27%20ry%3D%279%27%20transform%3D%27rotate%2816%2041.5%2017.5%29%27/%3E%3Cellipse%20cx%3D%2732%27%20cy%3D%2716%27%20rx%3D%278%27%20ry%3D%2711%27/%3E%3C/g%3E%3C/svg%3E");position:absolute;z-index:-1;bottom:0;width:min(1150px,84vw);aspect-ratio:2/1;background:var(--wm) center/contain no-repeat;opacity:0;pointer-events:none;transform:translateY(62%);transition:transform 1.6s cubic-bezier(.2,.7,.2,1),opacity 1.6s ease}
-:root[data-theme=dark] .wm{--wm:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2032%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23e6b877%27%20stroke-width%3D%27.7%27%3E%3Cellipse%20cx%3D%277%27%20cy%3D%2725%27%20rx%3D%274.2%27%20ry%3D%273.2%27%20transform%3D%27rotate%28-35%207%2025%29%27/%3E%3Cellipse%20cx%3D%2757%27%20cy%3D%2725%27%20rx%3D%274.2%27%20ry%3D%273.2%27%20transform%3D%27rotate%2835%2057%2025%29%27/%3E%3Cellipse%20cx%3D%2714%27%20cy%3D%2721%27%20rx%3D%276%27%20ry%3D%276.6%27%20transform%3D%27rotate%28-30%2014%2021%29%27/%3E%3Cellipse%20cx%3D%2750%27%20cy%3D%2721%27%20rx%3D%276%27%20ry%3D%276.6%27%20transform%3D%27rotate%2830%2050%2021%29%27/%3E%3Cellipse%20cx%3D%2722.5%27%20cy%3D%2717.5%27%20rx%3D%277.2%27%20ry%3D%279%27%20transform%3D%27rotate%28-16%2022.5%2017.5%29%27/%3E%3Cellipse%20cx%3D%2741.5%27%20cy%3D%2717.5%27%20rx%3D%277.2%27%20ry%3D%279%27%20transform%3D%27rotate%2816%2041.5%2017.5%29%27/%3E%3Cellipse%20cx%3D%2732%27%20cy%3D%2716%27%20rx%3D%278%27%20ry%3D%2711%27/%3E%3C/g%3E%3C/svg%3E")}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .wm{--wm:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2032%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23e6b877%27%20stroke-width%3D%27.7%27%3E%3Cellipse%20cx%3D%277%27%20cy%3D%2725%27%20rx%3D%274.2%27%20ry%3D%273.2%27%20transform%3D%27rotate%28-35%207%2025%29%27/%3E%3Cellipse%20cx%3D%2757%27%20cy%3D%2725%27%20rx%3D%274.2%27%20ry%3D%273.2%27%20transform%3D%27rotate%2835%2057%2025%29%27/%3E%3Cellipse%20cx%3D%2714%27%20cy%3D%2721%27%20rx%3D%276%27%20ry%3D%276.6%27%20transform%3D%27rotate%28-30%2014%2021%29%27/%3E%3Cellipse%20cx%3D%2750%27%20cy%3D%2721%27%20rx%3D%276%27%20ry%3D%276.6%27%20transform%3D%27rotate%2830%2050%2021%29%27/%3E%3Cellipse%20cx%3D%2722.5%27%20cy%3D%2717.5%27%20rx%3D%277.2%27%20ry%3D%279%27%20transform%3D%27rotate%28-16%2022.5%2017.5%29%27/%3E%3Cellipse%20cx%3D%2741.5%27%20cy%3D%2717.5%27%20rx%3D%277.2%27%20ry%3D%279%27%20transform%3D%27rotate%2816%2041.5%2017.5%29%27/%3E%3Cellipse%20cx%3D%2732%27%20cy%3D%2716%27%20rx%3D%278%27%20ry%3D%2711%27/%3E%3C/g%3E%3C/svg%3E")}}
+.wm{--wm:url(images/wm-brown.webp);position:absolute;z-index:-1;bottom:0;width:min(1150px,84vw);aspect-ratio:622/345;background:var(--wm) center/contain no-repeat;opacity:0;pointer-events:none;transform:translateY(62%);transition:transform 1.6s cubic-bezier(.2,.7,.2,1),opacity 1.6s ease}
+:root[data-theme=dark] .wm{--wm:url(images/wm-gold.webp)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .wm{--wm:url(images/wm-gold.webp)}}
 .wm-l{left:-10%}
 .wm-r{right:-10%}
 .wm-c{left:50%;margin-left:calc(min(1150px,84vw) / -2)}
 .mark.seen .wm{opacity:.055;transform:translateY(30%)}
-:root .dark .wm{--wm:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2032%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23f6eee2%27%20stroke-width%3D%27.7%27%3E%3Cellipse%20cx%3D%277%27%20cy%3D%2725%27%20rx%3D%274.2%27%20ry%3D%273.2%27%20transform%3D%27rotate%28-35%207%2025%29%27/%3E%3Cellipse%20cx%3D%2757%27%20cy%3D%2725%27%20rx%3D%274.2%27%20ry%3D%273.2%27%20transform%3D%27rotate%2835%2057%2025%29%27/%3E%3Cellipse%20cx%3D%2714%27%20cy%3D%2721%27%20rx%3D%276%27%20ry%3D%276.6%27%20transform%3D%27rotate%28-30%2014%2021%29%27/%3E%3Cellipse%20cx%3D%2750%27%20cy%3D%2721%27%20rx%3D%276%27%20ry%3D%276.6%27%20transform%3D%27rotate%2830%2050%2021%29%27/%3E%3Cellipse%20cx%3D%2722.5%27%20cy%3D%2717.5%27%20rx%3D%277.2%27%20ry%3D%279%27%20transform%3D%27rotate%28-16%2022.5%2017.5%29%27/%3E%3Cellipse%20cx%3D%2741.5%27%20cy%3D%2717.5%27%20rx%3D%277.2%27%20ry%3D%279%27%20transform%3D%27rotate%2816%2041.5%2017.5%29%27/%3E%3Cellipse%20cx%3D%2732%27%20cy%3D%2716%27%20rx%3D%278%27%20ry%3D%2711%27/%3E%3C/g%3E%3C/svg%3E")}
+:root .dark .wm{--wm:url(images/wm-cream.webp)}
 .dark.mark.seen .wm{opacity:.06}
-:root .closing .wm{--wm:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2032%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%233a2a20%27%20stroke-width%3D%27.7%27%3E%3Cellipse%20cx%3D%277%27%20cy%3D%2725%27%20rx%3D%274.2%27%20ry%3D%273.2%27%20transform%3D%27rotate%28-35%207%2025%29%27/%3E%3Cellipse%20cx%3D%2757%27%20cy%3D%2725%27%20rx%3D%274.2%27%20ry%3D%273.2%27%20transform%3D%27rotate%2835%2057%2025%29%27/%3E%3Cellipse%20cx%3D%2714%27%20cy%3D%2721%27%20rx%3D%276%27%20ry%3D%276.6%27%20transform%3D%27rotate%28-30%2014%2021%29%27/%3E%3Cellipse%20cx%3D%2750%27%20cy%3D%2721%27%20rx%3D%276%27%20ry%3D%276.6%27%20transform%3D%27rotate%2830%2050%2021%29%27/%3E%3Cellipse%20cx%3D%2722.5%27%20cy%3D%2717.5%27%20rx%3D%277.2%27%20ry%3D%279%27%20transform%3D%27rotate%28-16%2022.5%2017.5%29%27/%3E%3Cellipse%20cx%3D%2741.5%27%20cy%3D%2717.5%27%20rx%3D%277.2%27%20ry%3D%279%27%20transform%3D%27rotate%2816%2041.5%2017.5%29%27/%3E%3Cellipse%20cx%3D%2732%27%20cy%3D%2716%27%20rx%3D%278%27%20ry%3D%2711%27/%3E%3C/g%3E%3C/svg%3E")}
+:root .closing .wm{--wm:url(images/wm-brown.webp)}
 .closing.mark.seen .wm{opacity:.09}
 @media(max-width:700px){.wm{width:150vw}.wm-l,.wm-r,.wm-c{left:50%;right:auto;margin-left:-75vw}}
 
@@ -376,7 +373,6 @@ html.a11y-still *,html.a11y-still *::before,html.a11y-still *::after{animation:n
 .hero-in{min-height:0;justify-content:stretch;padding-top:50vw}
 .hero .copy{max-width:none;width:100%;text-align:center}
 .hero .copy::before{inset:-40px -20px}
-.hero-mark{align-items:center}
 .hero .sub{margin-inline:auto}
 .hero .cta{justify-content:center}
 .split,.faq .wrap{grid-template-columns:minmax(0,1fr)}
@@ -424,8 +420,9 @@ body{padding-bottom:84px}
 .evform .send{flex-direction:column;align-items:stretch}
 .evform .send .btn{width:100%}
 .book2{padding:36px 14px 28px}
-.brand .cr{width:38px;height:19px}
-.brand .bt b{font-size:30px}
+.brand img{height:54px;margin-block:-5px}
+.hero-mark{justify-content:center}
+.hero-mark img{width:min(64vw,270px)}
 .top .actions .btn.gold{padding:8px 14px;font-size:15px}
 footer .cols{grid-template-columns:minmax(0,1fr)}
 .lightbox .lb-p,.lightbox .lb-n{top:auto;bottom:16px;translate:none}
@@ -449,7 +446,7 @@ footer .cols{grid-template-columns:minmax(0,1fr)}
 <header class="top" id="top">
   <div class="demo-strip">אתר לדוגמה בלבד · אינו האתר הרשמי של בית של קפה</div>
   <div class="wrap">
-    <a class="brand" href="#main" aria-label="בית של קפה, לראש העמוד"><svg class="cr" viewBox="0 0 64 32" aria-hidden="true"><g fill="#e3b16c" stroke="#2a1a08" stroke-width="1.6" stroke-linejoin="round"><ellipse cx="7" cy="25" rx="4.2" ry="3.2" transform="rotate(-35 7 25)"/><ellipse cx="57" cy="25" rx="4.2" ry="3.2" transform="rotate(35 57 25)"/><ellipse cx="14" cy="21" rx="6" ry="6.6" transform="rotate(-30 14 21)"/><ellipse cx="50" cy="21" rx="6" ry="6.6" transform="rotate(30 50 21)"/><ellipse cx="22.5" cy="17.5" rx="7.2" ry="9" transform="rotate(-16 22.5 17.5)"/><ellipse cx="41.5" cy="17.5" rx="7.2" ry="9" transform="rotate(16 41.5 17.5)"/><ellipse cx="32" cy="16" rx="8" ry="11"/></g></svg><span class="bt"><b>בית של קפה</b><small>PATISSERIE &amp; ROASTERY</small></span></a>
+    <a class="brand" href="#main" aria-label="בית של קפה, לראש העמוד"><img src="images/logo-title-light.webp" alt="" width="320" height="238"></a>
     <nav aria-label="ניווט ראשי">
       <ul>
         <li><a href="#story">הסיפור</a></li>
@@ -488,7 +485,7 @@ footer .cols{grid-template-columns:minmax(0,1fr)}
   <img class="hero-pic" src="images/pastry-tray.webp" alt="מגש מאפים שיצא עכשיו מהתנור: קרואסונים, פטיסייר אוכמניות וסינבון קינמון" width="1170" height="1634" fetchpriority="high">
   <div class="hero-in wrap">
     <div class="copy">
-      <h1 class="hero-mark"><svg class="cr" viewBox="0 0 64 32" aria-hidden="true"><g fill="#e8bd7e" stroke="#fff4e4" stroke-width="1.4" stroke-linejoin="round"><ellipse cx="7" cy="25" rx="4.2" ry="3.2" transform="rotate(-35 7 25)"/><ellipse cx="57" cy="25" rx="4.2" ry="3.2" transform="rotate(35 57 25)"/><ellipse cx="14" cy="21" rx="6" ry="6.6" transform="rotate(-30 14 21)"/><ellipse cx="50" cy="21" rx="6" ry="6.6" transform="rotate(30 50 21)"/><ellipse cx="22.5" cy="17.5" rx="7.2" ry="9" transform="rotate(-16 22.5 17.5)"/><ellipse cx="41.5" cy="17.5" rx="7.2" ry="9" transform="rotate(16 41.5 17.5)"/><ellipse cx="32" cy="16" rx="8" ry="11"/></g></svg><b>בית של קפה</b><small>PATISSERIE &amp; ROASTERY</small></h1>
+      <h1 class="hero-mark"><img src="images/logo-light.webp" alt="בית של קפה · Patisserie &amp; Roastery" width="720" height="662" fetchpriority="high"></h1>
       <p class="tag">בית קפה קונדיטוריה משפחתי בראש פינה</p>
       <p class="sub">מאפים בעבודת יד שיוצאים חמים מהתנור, קפה בתערובות שלנו, ושולחן שתמיד יש בו מקום. דרך הגליל 46.</p>
       <div class="cta">
@@ -677,7 +674,7 @@ footer .cols{grid-template-columns:minmax(0,1fr)}
   <div class="wrap">
     <div class="cols">
       <div>
-        <a class="brand" href="#main" aria-label="בית של קפה, לראש העמוד"><svg class="cr" viewBox="0 0 64 32" aria-hidden="true"><g fill="#e3b16c" stroke="#2a1a08" stroke-width="1.6" stroke-linejoin="round"><ellipse cx="7" cy="25" rx="4.2" ry="3.2" transform="rotate(-35 7 25)"/><ellipse cx="57" cy="25" rx="4.2" ry="3.2" transform="rotate(35 57 25)"/><ellipse cx="14" cy="21" rx="6" ry="6.6" transform="rotate(-30 14 21)"/><ellipse cx="50" cy="21" rx="6" ry="6.6" transform="rotate(30 50 21)"/><ellipse cx="22.5" cy="17.5" rx="7.2" ry="9" transform="rotate(-16 22.5 17.5)"/><ellipse cx="41.5" cy="17.5" rx="7.2" ry="9" transform="rotate(16 41.5 17.5)"/><ellipse cx="32" cy="16" rx="8" ry="11"/></g></svg><span class="bt"><b>בית של קפה</b><small>PATISSERIE &amp; ROASTERY</small></span></a>
+        <a class="brand brand-f" href="#main" aria-label="בית של קפה, לראש העמוד"><img src="images/logo-light.webp" alt="" width="720" height="662" loading="lazy"></a>
         <p style="margin-top:14px;opacity:.85;font-size:15px">בית קפה קונדיטוריה משפחתי · מאפים בעבודת יד · קפה בתערובות שלנו</p>
       </div>
       <div>
