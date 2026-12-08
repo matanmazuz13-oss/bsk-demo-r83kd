@@ -277,3 +277,11 @@ h3 { font-size: 1.45rem; margin-bottom: .5rem; }
 .map { margin-top: 3rem; border: 1px solid var(--line); aspect-ratio: 16 / 6; overflow: hidden; }
 .map iframe { width: 100%; height: 100%; border: 0; display: block; filter: sepia(.15) saturate(.9); }
 @media (max-width: 980px) { .map { aspect-ratio: 4 / 3; } }
+
+/* Photos */
+.hero-media img { width: 100%; height: 100%; object-fit: cover; object-position: center 60%; display: block; }
+.g.photo { padding: 0; }
+.g.photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 55%; }
+.g.photo span { position: relative; z-index: 1; margin: 1.2rem; }
+.g.photo::after { display: none; }
+.hero-media img, .g.photo img { transform: scale(1.05); }
