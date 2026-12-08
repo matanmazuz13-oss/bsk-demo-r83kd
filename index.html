@@ -31,8 +31,9 @@
       </nav>
 
       <a href="#top" class="logo" aria-label="בית של קפה – לעמוד הבית">
+        <svg class="logo-mark" viewBox="0 0 64 32" aria-hidden="true"><path d="M6 24 C10 10 22 4 32 4 S54 10 58 24 C52 27 44 22 40 26 C36 20 28 20 24 26 C20 22 12 27 6 24Z" fill="#e3b77e" stroke="#2b2420" stroke-width="2" stroke-linejoin="round"/><path d="M24 26 C25 16 28 9 32 5 M40 26 C39 16 36 9 32 5 M14 23 C16 16 20 11 25 8 M50 23 C48 16 44 11 39 8" fill="none" stroke="#2b2420" stroke-width="1.6" stroke-linecap="round"/></svg>
         <span class="logo-main">בית של קפה</span>
-        <span class="logo-sub">קונדיטוריה משפחתית · ראש פינה</span>
+        <span class="logo-sub">PATISSERIE &amp; ROASTERY · ראש פינה</span>
       </a>
 
       <nav class="nav nav-end" aria-label="ניווט משני">
@@ -57,7 +58,7 @@
     <!-- Hero -->
     <section class="hero">
       <div class="hero-media">
-        <img src="images/latte.webp" alt="כוס קפה עם ציור לב בחלב, על גדם עץ, וקופסת ביסקוטי מהקונדיטוריה ברקע" />
+        <img src="images/cup-logo.webp" alt="כוס קפה עם הלוגו של בית של קפה על שולחן עץ, ומאחוריה חזית האבן והקשתות של המקום" />
       </div>
       <div class="hero-text">
         <p class="eyebrow">בית קפה קונדיטוריה משפחתי · ראש פינה</p>
@@ -104,10 +105,19 @@
       </article>
     </section>
 
+    <!-- Banner -->
+    <section class="banner">
+      <img src="images/counter.webp" alt="הדלפק של בית של קפה: ויטרינת קונדיטוריה, מכונת אספרסו וקיר אבן" loading="lazy" />
+      <div class="banner-caption">
+        <p class="eyebrow">בפנים</p>
+        <p>קיר אבן, ויטרינה מלאה ומכונת אספרסו שלא נחה.</p>
+      </div>
+    </section>
+
     <!-- Story -->
     <section class="split" id="story">
       <div class="split-media photo-media">
-        <img src="images/counter.webp" alt="הדלפק של בית של קפה: ויטרינת קונדיטוריה, מכונת אספרסו וקיר אבן כהה" loading="lazy" />
+        <img src="images/oven.webp" alt="קונדיטור מוציא מגש קרואסונים מהתנור, ומתחתיו מאפי שמרים שתופחים" loading="lazy" style="object-position:center 30%" />
       </div>
       <div class="split-text">
         <p class="eyebrow">הסיפור שלנו</p>
@@ -128,30 +138,22 @@
 
       <div class="cards">
         <article class="card">
-          <div class="card-media tone-coffee" aria-hidden="true">
-            <svg viewBox="0 0 200 160"><path d="M60 60 h70 v34 a35 35 0 0 1 -70 0z" fill="#fbf7f1" stroke="#2b2420" stroke-width="4"/><path d="M130 68 h10 a14 14 0 0 1 0 28 h-12" fill="none" stroke="#2b2420" stroke-width="4"/><path d="M80 70 q15 -8 30 0 q-15 14 -30 0z" fill="#c79a6b"/><ellipse cx="95" cy="132" rx="58" ry="7" fill="#2b2420" opacity=".15"/></svg>
-          </div>
+          <div class="card-media photo"><img src="images/latte.webp" alt="קפה הפוך עם ציור לב" loading="lazy" /></div>
           <h3>קפה בתערובות שלנו</h3>
           <p>אספרסו, הפוך, קפה קר ועוד – מתערובות שהרכבנו בעצמנו.</p>
         </article>
         <article class="card">
-          <div class="card-media tone-butter" aria-hidden="true">
-            <svg viewBox="0 0 200 160"><path d="M40 100 q60 -80 120 0 q-60 20 -120 0z" fill="#d9a35b" stroke="#2b2420" stroke-width="4"/><path d="M70 78 q30 10 60 0 M60 92 q40 12 80 0" fill="none" stroke="#2b2420" stroke-width="3"/><ellipse cx="100" cy="128" rx="62" ry="7" fill="#2b2420" opacity=".15"/></svg>
-          </div>
+          <div class="card-media photo croissants"><img src="images/oven.webp" alt="קרואסונים בתנור" loading="lazy" /></div>
           <h3>מאפים בעבודת יד</h3>
           <p>מאפי בוקר מתוקים ומלוחים, לחמים ומאפים – בעבודת יד, טריים מהתנור.</p>
         </article>
         <article class="card">
-          <div class="card-media tone-sage" aria-hidden="true">
-            <svg viewBox="0 0 200 160"><ellipse cx="100" cy="90" rx="70" ry="30" fill="#fbf7f1" stroke="#2b2420" stroke-width="4"/><circle cx="80" cy="85" r="14" fill="#f2c14e" stroke="#2b2420" stroke-width="3"/><path d="M105 78 h30 v14 h-30z" fill="#e8d6a8" stroke="#2b2420" stroke-width="3"/><circle cx="120" cy="100" r="6" fill="#b5442f"/><circle cx="132" cy="96" r="6" fill="#7f9a52"/></svg>
-          </div>
-          <h3>ארוחות בוקר</h3>
-          <p>ארוחת בוקר בנחת עם קפה טוב ולחם טרי – לפתוח את היום כמו שצריך.</p>
+          <div class="card-media photo"><img src="images/sandwiches.webp" alt="כריך על קרואסון עם מוצרלה ועגבניות, וכריך חביתה" loading="lazy" /></div>
+          <h3>כריכים וארוחות בוקר</h3>
+          <p>כריכים על מאפים ולחמים שלנו, עם ירקות טריים ומיץ – לפתוח את היום כמו שצריך.</p>
         </article>
         <article class="card">
-          <div class="card-media tone-rose" aria-hidden="true">
-            <svg viewBox="0 0 200 160"><path d="M50 110 h100 v-30 l-50 -30 l-50 30z" fill="#f3d7c7" stroke="#2b2420" stroke-width="4" stroke-linejoin="round"/><path d="M50 80 h100" stroke="#2b2420" stroke-width="3"/><circle cx="100" cy="46" r="7" fill="#b5442f" stroke="#2b2420" stroke-width="3"/><ellipse cx="100" cy="128" rx="60" ry="7" fill="#2b2420" opacity=".15"/></svg>
-          </div>
+          <div class="card-media photo"><img src="images/display.webp" alt="ויטרינת הקונדיטוריה" loading="lazy" /></div>
           <h3>עוגות קונדיטוריה</h3>
           <p>עוגות, טארטים ועוגיות מהקונדיטוריה שלנו – לצד הקפה, או הביתה למשפחה.</p>
         </article>
@@ -190,27 +192,14 @@
 
     <!-- Community -->
     <section class="split reverse" id="community">
-      <div class="split-media tone-terracotta" role="img" aria-label="משפחה יושבת יחד סביב שולחן">
-        <svg viewBox="0 0 400 480" aria-hidden="true">
-          <rect width="400" height="480" fill="#d9a48a"/>
-          <rect x="40" y="290" width="320" height="18" rx="4" fill="#5b3b28"/>
-          <rect x="70" y="308" width="10" height="110" fill="#5b3b28"/>
-          <rect x="320" y="308" width="10" height="110" fill="#5b3b28"/>
-          <circle cx="110" cy="210" r="28" fill="#f6efe3" stroke="#2b2420" stroke-width="4"/>
-          <path d="M70 290 q40 -60 80 0" fill="#2f4a3a" stroke="#2b2420" stroke-width="4"/>
-          <circle cx="200" cy="200" r="28" fill="#f6efe3" stroke="#2b2420" stroke-width="4"/>
-          <path d="M160 290 q40 -66 80 0" fill="#e9c46a" stroke="#2b2420" stroke-width="4"/>
-          <circle cx="290" cy="210" r="28" fill="#f6efe3" stroke="#2b2420" stroke-width="4"/>
-          <path d="M250 290 q40 -60 80 0" fill="#a4563a" stroke="#2b2420" stroke-width="4"/>
-          <rect x="130" y="272" width="22" height="18" fill="#fbf7f1" stroke="#2b2420" stroke-width="3"/>
-          <rect x="245" y="272" width="22" height="18" fill="#fbf7f1" stroke="#2b2420" stroke-width="3"/>
-        </svg>
+      <div class="split-media photo-media">
+        <img src="images/patio.webp" alt="החצר של בית של קפה: שולחנות וכיסאות מול חזית האבן, ובפנים הקונדיטור עובד" loading="lazy" style="object-position:18% 50%; transform:scale(1.4); transform-origin:40% 22%" />
       </div>
       <div class="split-text">
         <p class="eyebrow">המשפחה</p>
         <h2>עסק משפחתי, אירוח של בית</h2>
         <p>מאחורי הדלפק עומדת משפחה אחת, שמכינה כל מאפה וכל כוס כאילו הם מוגשים לאורחים בבית.</p>
-        <p>אצלנו מכירים את הלקוחות הקבועים בשם, זוכרים איך כל אחד שותה את הקפה, ותמיד שמחים לראות פנים חדשות.</p>
+        <p>בחוץ מחכה חצר עם שולחנות, מול חזית האבן והקשתות – מקום טוב לשבת עם הקפה. אצלנו מכירים את הלקוחות הקבועים בשם, זוכרים איך כל אחד שותה את הקפה, ותמיד שמחים לראות פנים חדשות.</p>
         <a href="#visit" class="link-arrow">בואו להכיר אותנו <span aria-hidden="true">←</span></a>
       </div>
     </section>
@@ -230,13 +219,12 @@
         <h2>רגעים מהבית</h2>
       </div>
       <div class="gallery-grid">
-        <div class="g g1 photo"><img src="images/latte.webp" alt="קפה הפוך עם ציור לב" loading="lazy" /><span>הקפה של הבוקר</span></div>
-        <div class="g g2 tone-butter"><span>מגש קרואסונים</span></div>
-        <div class="g g3 photo"><img src="images/counter.webp" alt="הדלפק והוויטרינה" loading="lazy" /><span>הדלפק</span></div>
-        <div class="g g4 tone-rose"><span>עוגת שמרים</span></div>
-        <div class="g g5 tone-olive"><span>מהקונדיטוריה</span></div>
+        <div class="g g1 photo"><img src="images/counter-wide.webp" alt="הדלפק, הוויטרינה וקיר האבן" loading="lazy" /><span>בפנים</span></div>
+        <div class="g g2 photo"><img src="images/sandwiches.webp" alt="כריכים טריים ומיץ" loading="lazy" style="object-position:center 70%" /><span>כריכים טריים</span></div>
+        <div class="g g3 photo"><img src="images/latte.webp" alt="קפה הפוך עם ציור לב" loading="lazy" /><span>הקפה של הבוקר</span></div>
+        <div class="g g4 photo"><img src="images/oven.webp" alt="מאפים בתנור" loading="lazy" style="object-position:center 20%" /><span>ישר מהתנור</span></div>
+        <div class="g g5 photo"><img src="images/patio.webp" alt="החצר" loading="lazy" style="object-position:30% 50%" /><span>החצר</span></div>
       </div>
-      <p class="gallery-note">* שאר התמונות מהמקום יתווספו בקרוב</p>
     </section>
 
     <!-- Visit -->
