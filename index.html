@@ -51,7 +51,7 @@ h2{font-size:clamp(32px,3.8vw,46px)}
 h3{font-size:23px}
 p{margin:0}
 a{color:inherit}
-a[href^="tel:"]{white-space:nowrap}
+a[href^="tel:"],span[dir="ltr"]{white-space:nowrap}
 img{max-width:100%;height:auto;display:block}
 .wrap{max-width:1240px;margin-inline:auto}
 .band{padding-block:clamp(64px,8vw,120px);padding-inline:max(5vw,16px)}
@@ -249,12 +249,21 @@ textarea{min-height:92px;resize:vertical}
 .toast.show{opacity:1;translate:-50% 0}
 
 /* faq */
-.faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px)}
+.faq-ask{display:flex;align-items:center;gap:14px 18px;flex-wrap:wrap;color:var(--soft)}
+.ftabs{display:none}
+.fgroups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:start}
+.fgroup{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:22px 24px 6px}
+.fgroup h3{display:flex;align-items:center;gap:12px;font-size:22px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.fgroup h3 .ic{width:38px;height:38px;border-radius:50%;background:color-mix(in srgb,var(--gold) 11%,transparent);color:var(--gold);display:grid;place-items:center;flex:none}
+.fgroup h3 svg{width:19px;height:19px}
+.fgroup details:last-child{border-bottom:0}
+.fgroup summary{font-size:17px;padding:17px 0}
+.fgroup details p{font-size:16px;padding-bottom:18px}
 details{border-bottom:1px solid var(--line)}
 summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;font:500 18.5px/1.35 Heebo,sans-serif;transition:color .2s}
 summary:hover{color:var(--accent)}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"";flex:none;width:30px;height:30px;border-radius:50%;border:1px solid color-mix(in srgb,var(--accent) 40%,transparent);background:linear-gradient(var(--accent),var(--accent)) center/14px 2px no-repeat,linear-gradient(var(--accent),var(--accent)) center/2px 14px no-repeat;transition:transform .25s,background-color .25s}
+summary::after{content:"";flex:none;width:28px;height:28px;border-radius:50%;border:1px solid color-mix(in srgb,var(--accent) 40%,transparent);background:linear-gradient(var(--accent),var(--accent)) center/14px 2px no-repeat,linear-gradient(var(--accent),var(--accent)) center/2px 14px no-repeat;transition:transform .25s,background-color .25s}
 details[open] summary::after{background-color:color-mix(in srgb,var(--accent) 12%,transparent);transform:rotate(45deg)}
 details p{padding:0 0 20px;color:var(--soft);max-width:62ch}
 
@@ -336,7 +345,14 @@ html.a11y-still *,html.a11y-still *::before,html.a11y-still *::after{animation:n
 .hero .copy::before{inset:-40px -20px}
 .hero .sub{margin-inline:auto}
 .hero .cta{justify-content:center}
-.split,.faq .wrap{grid-template-columns:minmax(0,1fr)}
+.split{grid-template-columns:minmax(0,1fr)}
+.ftabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin:0 0 14px;padding:4px;border:1px solid var(--line);border-radius:999px;background:var(--bg)}
+.ftabs button{min-height:44px;border:0;background:transparent;color:var(--ink);font:500 15px Heebo,sans-serif;padding:8px 6px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.ftabs button[aria-selected=true]{background:var(--brand);color:var(--cream)}
+.fgroups{grid-template-columns:minmax(0,1fr)}
+html.js .fgroup:not(.on){display:none}
+html.js .fgroup h3{display:none}
+html.js .fgroup{padding-top:6px}
 .visit3{grid-template-columns:minmax(0,1fr)}
 .split.rev>.media{order:0}
 .media{max-width:560px}
@@ -454,7 +470,7 @@ footer .cols{grid-template-columns:minmax(0,1fr)}
 
 <div class="quick">
   <div class="wrap">
-    <a class="qi" href="#visit"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span><small id="qStatus">שעות פתיחה</small><b id="qHours">07:00–18:00</b></span></a>
+    <a class="qi" href="#visit"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span><small id="qStatus">שעות פתיחה</small><b id="qHours" dir="ltr">07:00–18:00</b></span></a>
     <a class="qi" href="https://maps.app.goo.gl/dfF8oz6YPuX3cCUS9" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span><small>כתובת</small><b>דרך הגליל 46, ראש פינה</b></span></a>
     <a class="qi" href="#visit"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="4"/><path d="M10 17V7.5h3.2a3 3 0 0 1 0 6H10"/></svg></span><span><small>חניה</small><b>חינם, מגרש וברחוב</b></span></a>
     <a class="qi" href="#faq"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9.5" r="6"/><path d="M8.8 14.6 7.5 21l4.5-2.2 4.5 2.2-1.3-6.4"/><path d="M9.5 9.6l1.7 1.7 3.3-3.4"/></svg></span><span><small>כשרות</small><b>כשר למהדרין</b></span></a>
@@ -561,7 +577,7 @@ footer .cols{grid-template-columns:minmax(0,1fr)}
         <h2>מחכים לכם בראש פינה</h2>
         <p class="lead">בית קפה קונדיטוריה משפחתי, על דרך הגליל. אפשר לשבת בפנים, בחצר, או לחטוף קפה בדרך.</p>
         <dl class="facts">
-          <div><dt id="vToday">היום</dt><dd id="vHours">07:00–18:00</dd></div>
+          <div><dt id="vToday">היום</dt><dd id="vHours">⁦07:00–18:00⁩</dd></div>
           <div><dt>כתובת</dt><dd>דרך הגליל 46, ראש פינה</dd></div>
           <div><dt>חניה</dt><dd>חינם, בשפע</dd></div>
         </dl>
@@ -614,25 +630,37 @@ footer .cols{grid-template-columns:minmax(0,1fr)}
 
 <section class="band alt faq" id="faq">
   <div class="wrap">
-    <div>
-      <span class="eyebrow">שאלות</span>
-      <h2>שאלות נפוצות</h2>
-      <p class="lead">לא מצאתם תשובה? כתבו לנו בוואטסאפ ונשמח לעזור.</p>
-      <a class="btn ghost" style="margin-top:22px" data-wa="היי בית של קפה, יש לי שאלה:" href="#" target="_blank" rel="noopener">שאלה בוואטסאפ</a>
+    <div class="thead">
+      <div><span class="eyebrow">שאלות</span><h2>שאלות נפוצות</h2></div>
+      <div class="faq-ask"><p>לא מצאתם תשובה? כתבו לנו ונשמח לעזור.</p><a class="btn ghost" data-wa="היי בית של קפה, יש לי שאלה:" href="#" target="_blank" rel="noopener">שאלה בוואטסאפ</a></div>
     </div>
-    <div>
-      <details open><summary>צריך להזמין מקום מראש?</summary><p>לא חייבים – אפשר פשוט לבוא, לבחור מאפה מהוויטרינה ולהתיישב, בפנים או בחצר. רוצים להיות בטוחים שמחכה לכם שולחן? אפשר לשמור מקום מראש בוואטסאפ או בטלפון <a href="tel:+972524242814" dir="ltr">052-424-2814</a>.</p></details>
-      <details><summary>המקום כשר?</summary><p>כן, בית של קפה כשר למהדרין.</p></details>
-      <details><summary>אפשר להזמין מגשי מאפים או עוגות לאירוע?</summary><p>כן. מלאו את טופס ההזמנות בעמוד, שנפתח כהודעת וואטסאפ מוכנה, ונחזור אליכם עם הצעה ומועד איסוף.</p></details>
-      <details><summary>מה זה "קפה בתערובות שלנו"?</summary><p>הקפה שלנו בקלייה מקומית, ואת התערובות אנחנו מרכיבים בעצמנו – לאספרסו, להפוך, לקר ועוד.</p></details>
-      <details><summary>אפשר לקחת מאפים ועוגות הביתה?</summary><p>בטח. קראנצ'ים, ביסקוטי ועוגות מחכים ארוזים ליד הדלפק, ואפשר לארוז כל מאפה מהוויטרינה.</p></details>
-      <details><summary>יש מקום לשבת בחוץ?</summary><p>כן, יש חצר עם שולחנות מול חזית האבן והקשתות, וגם ישיבה בפנים ליד קיר האבן.</p></details>
-      <details><summary>יש חניה?</summary><p>כן, וחינם: יש מגרש חניה וגם חניה לאורך הרחוב, ובדרך כלל יש מקום בשפע.</p></details>
-      <details><summary>המקום נגיש לכיסאות גלגלים?</summary><p>כן. הכניסה נגישה, ויש מקומות ישיבה נגישים.</p></details>
-      <details><summary>אפשר להגיע עם ילדים או עם הכלב?</summary><p>בשמחה. המקום מתאים לילדים, וכלבים מוזמנים לשבת איתכם בחצר.</p></details>
-      <details><summary>יש Wi‑Fi?</summary><p>כן, Wi‑Fi חינם. האווירה רגועה ונעימה, ומקום טוב לשבת גם לבד עם קפה ומאפה.</p></details>
-      <details><summary>איך אפשר לשלם?</summary><p>בכרטיסי אשראי ובכרטיסי חיוב, וגם בתשלום בנייד בקירוב.</p></details>
-      <details><summary>מה שעות הפתיחה?</summary><p>ראשון עד חמישי 07:00–18:00, שישי 07:00–14:30, שבת סגור.</p></details>
+    <div class="ftabs" role="tablist" aria-label="נושאי השאלות">
+      <button type="button" role="tab" id="fg1-t" aria-controls="fg1" aria-selected="true">הגעה וביקור</button>
+      <button type="button" role="tab" id="fg2-t" aria-controls="fg2" aria-selected="false">בבית הקפה</button>
+      <button type="button" role="tab" id="fg3-t" aria-controls="fg3" aria-selected="false">הזמנות ותשלום</button>
+    </div>
+    <div class="fgroups">
+      <section class="fgroup" id="fg1" aria-labelledby="fg1-h">
+        <h3 id="fg1-h"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>הגעה וביקור</h3>
+        <details><summary>מה שעות הפתיחה?</summary><p>ראשון עד חמישי <span dir="ltr">07:00–18:00</span>, שישי <span dir="ltr">07:00–14:30</span>, שבת סגור.</p></details>
+        <details><summary>יש חניה?</summary><p>כן, וחינם: יש מגרש חניה וגם חניה לאורך הרחוב, ובדרך כלל יש מקום בשפע.</p></details>
+        <details><summary>המקום נגיש לכיסאות גלגלים?</summary><p>כן. הכניסה נגישה, ויש מקומות ישיבה נגישים.</p></details>
+        <details><summary>יש מקום לשבת בחוץ?</summary><p>כן, יש חצר עם שולחנות מול חזית האבן והקשתות, וגם ישיבה בפנים ליד קיר האבן.</p></details>
+      </section>
+      <section class="fgroup" id="fg2" aria-labelledby="fg2-h">
+        <h3 id="fg2-h"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6z"/><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H16M8 3c-1 1.5 1 2.5 0 4M12 3c-1 1.5 1 2.5 0 4"/></svg></span>בבית הקפה</h3>
+        <details><summary>המקום כשר?</summary><p>כן, בית של קפה כשר למהדרין.</p></details>
+        <details><summary>מה זה "קפה בתערובות שלנו"?</summary><p>הקפה שלנו בקלייה מקומית, ואת התערובות אנחנו מרכיבים בעצמנו – לאספרסו, להפוך, לקר ועוד.</p></details>
+        <details><summary>אפשר להגיע עם ילדים או עם הכלב?</summary><p>בשמחה. המקום מתאים לילדים, וכלבים מוזמנים לשבת איתכם בחצר.</p></details>
+        <details><summary>יש Wi‑Fi?</summary><p>כן, Wi‑Fi חינם. האווירה רגועה ונעימה, ומקום טוב לשבת גם לבד עם קפה ומאפה.</p></details>
+      </section>
+      <section class="fgroup" id="fg3" aria-labelledby="fg3-h">
+        <h3 id="fg3-h"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h3"/></svg></span>הזמנות ותשלום</h3>
+        <details><summary>צריך להזמין מקום מראש?</summary><p>לא חייבים – אפשר פשוט לבוא, לבחור מאפה מהוויטרינה ולהתיישב, בפנים או בחצר. רוצים להיות בטוחים שמחכה לכם שולחן? אפשר לשמור מקום מראש בוואטסאפ או בטלפון <a href="tel:+972524242814" dir="ltr">052-424-2814</a>.</p></details>
+        <details><summary>אפשר להזמין מגשי מאפים או עוגות לאירוע?</summary><p>כן. מלאו את טופס ההזמנות בעמוד, שנפתח כהודעת וואטסאפ מוכנה, ונחזור אליכם עם הצעה ומועד איסוף.</p></details>
+        <details><summary>אפשר לקחת מאפים ועוגות הביתה?</summary><p>בטח. קראנצ'ים, ביסקוטי ועוגות מחכים ארוזים ליד הדלפק, ואפשר לארוז כל מאפה מהוויטרינה.</p></details>
+        <details><summary>איך אפשר לשלם?</summary><p>בכרטיסי אשראי ובכרטיסי חיוב, וגם בתשלום בנייד בקירוב.</p></details>
+      </section>
     </div>
   </div>
 </section>
@@ -663,7 +691,7 @@ footer .cols{grid-template-columns:minmax(0,1fr)}
       </div>
       <div>
         <h4>שעות פתיחה</h4>
-        <ul><li>ראשון–חמישי 07:00–18:00</li><li>שישי 07:00–14:30</li><li>שבת סגור</li></ul>
+        <ul><li>ראשון–חמישי <span dir="ltr">07:00–18:00</span></li><li>שישי <span dir="ltr">07:00–14:30</span></li><li>שבת סגור</li></ul>
       </div>
       <div>
         <h4>בואו לבקר</h4>
@@ -750,7 +778,7 @@ footer .cols{grid-template-columns:minmax(0,1fr)}
     } catch (e) { const d = new Date(); return {date:new Date(d.getFullYear(),d.getMonth(),d.getDate()), day:d.getDay(), min:d.getHours()*60+d.getMinutes()}; }
   };
   const N = nowIL();
-  const range = h => h ? `${h[0]}–${h[1]}` : 'סגור';
+  const range = h => h ? `\u2066${h[0]}–${h[1]}\u2069` : 'סגור';
   const groups = [[0,4,'ראשון–חמישי'],[5,5,'שישי'],[6,6,'שבת']];
   $('hours').innerHTML = groups.map(([f,t,name]) => { const today = N.day >= f && N.day <= t; return `<li${today?' class="today"':''}><span>${name}${today?' · היום':''}</span><b>${range(HOURS[f])}</b></li>`; }).join('');
   const status = () => {
@@ -879,9 +907,25 @@ footer .cols{grid-template-columns:minmax(0,1fr)}
   faqItems.forEach(d => d.querySelector('summary').addEventListener('click', e => {
     e.preventDefault();
     const opening = !d.open;
-    if (opening) faqItems.forEach(o => { if (o !== d && o.open) toggleFaq(o, false); });
+    if (opening) faqItems.forEach(o => { if (o !== d && o.open && o.parentElement === d.parentElement) toggleFaq(o, false); });
     toggleFaq(d, opening);
   }));
+
+  /* FAQ topics: tabs on narrow screens, all three side by side on wide ones */
+  const fTabs = [...document.querySelectorAll('.ftabs [role=tab]')], fGroups = [...document.querySelectorAll('.fgroup')];
+  const pickTopic = i => {
+    fTabs.forEach((t, k) => { t.setAttribute('aria-selected', String(k === i)); t.tabIndex = k === i ? 0 : -1; });
+    fGroups.forEach((g, k) => { g.classList.toggle('on', k === i); if (k === i) g.classList.add('in'); });
+  };
+  fTabs.forEach((t, i) => {
+    t.addEventListener('click', () => pickTopic(i));
+    t.addEventListener('keydown', e => {
+      const step = e.key === 'ArrowLeft' ? 1 : e.key === 'ArrowRight' ? -1 : 0;
+      if (!step) return;
+      e.preventDefault(); const n = (i + step + fTabs.length) % fTabs.length; pickTopic(n); fTabs[n].focus();
+    });
+  });
+  pickTopic(0);
 
   /* hero parallax */
   const heroPic = document.querySelector('.hero-pic'), heroEl = document.querySelector('.hero');
@@ -906,7 +950,7 @@ footer .cols{grid-template-columns:minmax(0,1fr)}
     ['.quick .qi','',1], ['.band h2','',0], ['.lead','',0], ['.thead p','',0], ['.ticks li','',1], ['.sign','',0],
     ['.media .main','rv-r',0], ['.media .float','rv-pop',0], ['.head-c p','',0], ['.pillar','',1], ['.card','',1], ['.daily','',0],
     ['.strip button','rv-l',1], ['.evform','',0], ['.facts','',0], ['.visit3 > section','',1], ['.perks li','rv-pop',1],
-    ['#faq details','',1], ['#faq .btn','',0], ['.closing p','',0], ['.closing .row','',0], ['footer .cols > div','',1]
+    ['.fgroup','',1], ['#faq .btn','',0], ['.closing p','',0], ['.closing .row','',0], ['footer .cols > div','',1]
   ];
   const rvObs = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { const t = en.target; t.classList.add('in'); rvObs.unobserve(t); setTimeout(() => t.classList.add('done'), 1000 + (parseFloat(t.style.getPropertyValue('--d')) || 0) * 1000); } }), {threshold:.12, rootMargin:'0px 0px -6% 0px'});
   RV.forEach(([sel, extra, stagger]) => document.querySelectorAll(sel).forEach(el => {
