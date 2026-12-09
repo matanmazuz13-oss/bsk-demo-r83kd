@@ -45,7 +45,7 @@
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;scroll-padding-top:108px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 Heebo,"Segoe UI",Arial,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.2;letter-spacing:0;text-wrap:balance;margin:0}
 h2{font-size:clamp(32px,3.8vw,46px)}
@@ -92,11 +92,11 @@ img{max-width:100%;height:auto;display:block}
 
 /* announcement + header */
 .notice{background:var(--brand-d);color:var(--cream);font-size:14px;text-align:center;padding:8px 16px}
-.notice .demo{display:inline-block;background:var(--gold-l);color:#2a1a08;font-weight:700;font-size:12.5px;line-height:1;padding:5px 10px;border-radius:999px;margin-inline-end:10px;vertical-align:1px}
 .notice b{color:var(--gold-l);font-weight:500}
 .notice .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-inline-end:6px;background:#8a8580;vertical-align:middle}
 .notice .dot.open{background:#5fd38a;box-shadow:0 0 0 3px rgba(95,211,138,.25)}
 header.top{position:sticky;top:0;z-index:40;background:color-mix(in srgb,#33251c 96%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:var(--cream);border-bottom:1px solid rgba(255,255,255,.1);transition:box-shadow .3s}
+.demo-strip{background:repeating-linear-gradient(-45deg,#e8bd7e 0 14px,#dfb06f 14px 28px);color:#2a1a08;font:700 12.5px/1.25 Heebo,sans-serif;text-align:center;padding:5px 12px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 header.top.scrolled{box-shadow:0 8px 24px rgba(0,0,0,.2)}
 .top .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px)}
 .top nav{margin-inline-start:auto}
@@ -427,9 +427,10 @@ footer .cols{grid-template-columns:minmax(0,1fr)}
 <script>document.documentElement.classList.add('js')</script>
 <a class="skip" href="#main">דלג לתוכן הראשי</a>
 
-<div class="notice" role="status"><span class="demo">אתר לדוגמה</span><span class="dot" id="nDot"></span><span id="nText">בית קפה קונדיטוריה משפחתי</span><span class="nx"> · </span><b class="nx">מאפים בעבודת יד · קפה בתערובות שלנו</b></div>
+<div class="notice" role="status"><span class="dot" id="nDot"></span><span id="nText">בית קפה קונדיטוריה משפחתי</span><span class="nx"> · </span><b class="nx">מאפים בעבודת יד · קפה בתערובות שלנו</b></div>
 
 <header class="top" id="top">
+  <div class="demo-strip" role="note">אתר לדוגמה בלבד · אינו האתר הרשמי של בית של קפה</div>
   <div class="wrap">
     <a class="brand" href="#main" aria-label="בית של קפה, לראש העמוד"><img src="images/logo-title-light.webp" alt="" width="320" height="238"></a>
     <nav aria-label="ניווט ראשי">
