@@ -11,7 +11,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="בית של קפה · Patisserie &amp; Roastery · ראש פינה">
 <meta property="og:description" content="בית של קפה בראש פינה: בית קפה וקונדיטוריה של משפחה, שמייצרת את כל מה שבוויטרינה מאפס, ביד. קפה בקלייה מקומית בתערובות שלנו. כשר למהדרין. דרך הגליל 46.">
-<meta property="og:image" content="images/pastry-tray.webp">
+<meta property="og:image" content="images/hero-cafe.webp">
 <meta property="og:locale" content="he_IL">
 <link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
@@ -120,7 +120,7 @@ header.top.scrolled{box-shadow:0 8px 24px rgba(0,0,0,.2)}
 /* hero */
 .hero{position:relative;overflow:hidden;background:#1a120c;color:#fff;isolation:isolate}
 .hero-bg{position:absolute;inset:-40px;width:calc(100% + 80px);height:calc(100% + 80px);max-width:none;object-fit:cover;object-position:50% 60%;filter:blur(34px) brightness(.45) saturate(1.15);z-index:-3}
-.hero-pic{position:absolute;left:0;top:-16%;height:136%;width:auto;max-width:none;z-index:-2;-webkit-mask-image:linear-gradient(to right,#000 72%,transparent);mask-image:linear-gradient(to right,#000 72%,transparent);animation:heroIn 1.9s cubic-bezier(.2,.7,.2,1) both,drift 24s ease-in-out 1.9s infinite alternate;will-change:translate}
+.hero-pic{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:38% 55%;z-index:-2;animation:heroIn 1.9s cubic-bezier(.2,.7,.2,1) both,drift 24s ease-in-out 1.9s infinite alternate;will-change:translate}
 @keyframes drift{from{transform:scale(1)}to{transform:scale(1.05)}}
 @keyframes heroIn{from{opacity:0;scale:1.14;filter:blur(10px) brightness(.7)}to{opacity:1;scale:1;filter:none}}
 @keyframes heroFade{from{opacity:0}to{opacity:1}}
@@ -351,9 +351,9 @@ html.a11y-still *,html.a11y-still *::before,html.a11y-still *::after{animation:n
 @media(max-width:980px){.top nav,.top .hide-m{display:none}.burger{display:grid}.quick .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:900px){
 .hero-bg{display:none}
-.hero-pic{inset:auto;top:-28vw;left:-5vw;width:110vw;height:auto;-webkit-mask-image:none;mask-image:none}
-.hero::before{background:linear-gradient(to bottom,rgba(var(--shade),.12) 0,rgba(var(--shade),0) 8vw,rgba(var(--shade),0) 40vw,rgba(var(--shade),.78) 58vw,rgba(var(--shade),.94) 100%)}
-.hero-in{min-height:0;justify-content:stretch;padding-top:50vw}
+.hero-pic{inset:0 0 auto;width:100%;height:86vw;object-position:22% 55%}
+.hero::before{background:linear-gradient(to bottom,rgba(var(--shade),.12) 0,rgba(var(--shade),0) 8vw,rgba(var(--shade),0) 46vw,rgba(var(--shade),.8) 72vw,rgba(var(--shade),.95) 86vw,rgba(var(--shade),.95) 100%)}
+.hero-in{min-height:0;justify-content:stretch;padding-top:54vw}
 .hero .copy{max-width:none;width:100%;text-align:center}
 .hero .copy::before{inset:-40px -20px}
 .hero .sub{margin-inline:auto}
@@ -386,9 +386,9 @@ footer .cols{grid-template-columns:repeat(2,minmax(0,1fr))}
 body{padding-bottom:84px}
 .a11y{left:10px;right:10px;width:auto;bottom:calc(84px + env(safe-area-inset-bottom))}
 .toast{bottom:96px}
-.hero-pic{top:-22vw;left:-20vw;width:140vw}
-.hero::before{background:linear-gradient(to bottom,rgba(var(--shade),.12) 0,rgba(var(--shade),0) 10vw,rgba(var(--shade),0) 62vw,rgba(var(--shade),.78) 92vw,rgba(var(--shade),.94) 100%)}
-.hero-in{padding-top:78vw;padding-bottom:96px}
+.hero-pic{height:84vw;object-position:19% 55%}
+.hero::before{background:linear-gradient(to bottom,rgba(var(--shade),.12) 0,rgba(var(--shade),0) 8vw,rgba(var(--shade),0) 50vw,rgba(var(--shade),.8) 74vw,rgba(var(--shade),.95) 84vw,rgba(var(--shade),.95) 100%)}
+.hero-in{padding-top:58vw;padding-bottom:96px}
 .hero .tag{font-size:19px}
 .hero .sub{font-size:16px}
 .quick .wrap{grid-template-columns:repeat(2,minmax(0,1fr));gap:0;padding:4px}
@@ -468,8 +468,8 @@ footer .cols{grid-template-columns:minmax(0,1fr)}
 
 <main id="main">
 <section class="hero" aria-label="בית של קפה">
-  <img class="hero-bg" src="images/pastry-tray.webp" alt="" aria-hidden="true">
-  <img class="hero-pic" src="images/pastry-tray.webp" alt="מגש מאפים שיצא עכשיו מהתנור: קרואסונים, פטיסייר אוכמניות וסינבון קינמון" width="1170" height="1634" fetchpriority="high">
+  <img class="hero-bg" src="images/hero-cafe.webp" alt="" aria-hidden="true">
+  <img class="hero-pic" src="images/hero-cafe.webp" alt="בית הקפה מבפנים: קיר אבן בזלת, ויטרינת העוגות, הדלפק ומכונת האספרסו" width="1920" height="940" fetchpriority="high">
   <div class="hero-in wrap">
     <div class="copy">
       <h1 class="hero-mark"><img src="images/logo-light.webp" alt="בית של קפה · Patisserie &amp; Roastery" width="720" height="662" fetchpriority="high"></h1>
@@ -592,7 +592,7 @@ footer .cols{grid-template-columns:minmax(0,1fr)}
   <div class="wm wm-r" aria-hidden="true"></div>
   <div class="wrap">
     <div class="split visit-top">
-      <div class="media"><img class="main" src="images/counter.webp" alt="הדלפק בבית של קפה" loading="lazy" style="aspect-ratio:5/4;object-position:50% 45%"></div>
+      <div class="media"><img class="main" src="images/counter-wide.webp" alt="הדלפק והמדפים בבית של קפה" loading="lazy" style="aspect-ratio:5/4;object-position:45% 50%"></div>
       <div>
         <span class="eyebrow">בואו לבקר</span>
         <h2>מחכים לכם בראש פינה</h2>
