@@ -283,6 +283,18 @@ footer .demo-note{margin:28px 0 0;padding:12px 16px;border:1px dashed rgba(232,1
 footer .legal{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);font-size:14px;opacity:.8}
 footer .legal button{background:none;border:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer;padding:0}
 
+/* the logo rises faintly from the bottom of each section, tinted to that section's ground */
+.mark{position:relative;overflow:hidden;isolation:isolate}
+.band{--wmc:light-dark(rgb(58 42 32/.10),rgb(232 189 126/.09))}
+.band.alt{--wmc:light-dark(rgb(152 96 42/.13),rgb(246 238 226/.07))}
+.band.tint,.band.closing{--wmc:light-dark(rgb(122 74 38/.12),rgb(232 189 126/.11))}
+.wm{--w:min(980px,80vw);position:absolute;z-index:-1;bottom:0;width:var(--w);aspect-ratio:713/655;background:var(--wmc);-webkit-mask:url(images/wm-logo.webp) center/contain no-repeat;mask:url(images/wm-logo.webp) center/contain no-repeat;opacity:0;pointer-events:none;transform:translateY(62%);transition:transform 1.6s cubic-bezier(.2,.7,.2,1),opacity 1.6s ease}
+.wm-l{left:-8%}
+.wm-r{right:-8%}
+.wm-c{left:50%;margin-left:calc(var(--w) / -2)}
+.wm.up{opacity:1;transform:translateY(30%)}
+@media(max-width:700px){.wm{--w:150vw}.wm-l,.wm-r{left:50%;right:auto;margin-left:calc(var(--w) / -2)}}
+
 /* scroll reveal */
 html.js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
 html.js .rv.rv-r{transform:translateX(40px)}
@@ -481,7 +493,8 @@ footer .cols{grid-template-columns:minmax(0,1fr)}
   </div>
 </div>
 
-<section class="band" id="story">
+<section class="band mark" id="story">
+  <div class="wm wm-l" aria-hidden="true"></div>
   <div class="wrap split">
     <div class="media">
       <img class="main" src="images/oven.webp" alt="הקונדיטור מוציא מגש קרואסונים מהתנור, ומתחתיו מאפי שמרים תופחים" loading="lazy" style="object-position:50% 30%">
@@ -502,7 +515,8 @@ footer .cols{grid-template-columns:minmax(0,1fr)}
   </div>
 </section>
 
-<section class="band alt pillars" aria-labelledby="pillarsH">
+<section class="band mark alt pillars" aria-labelledby="pillarsH">
+  <div class="wm wm-r" aria-hidden="true"></div>
   <div class="wrap">
     <div class="head-c">
       <span class="eyebrow">PATISSERIE &amp; ROASTERY</span>
@@ -518,7 +532,8 @@ footer .cols{grid-template-columns:minmax(0,1fr)}
   </div>
 </section>
 
-<section class="band" id="table">
+<section class="band mark" id="table">
+  <div class="wm wm-l" aria-hidden="true"></div>
   <div class="wrap">
     <div class="thead">
       <div><span class="eyebrow">מה יש אצלנו</span><h2>מה מחכה לכם בוויטרינה</h2></div>
@@ -533,7 +548,8 @@ footer .cols{grid-template-columns:minmax(0,1fr)}
   </div>
 </section>
 
-<section class="band alt gallery" id="gallery">
+<section class="band mark alt gallery" id="gallery">
+  <div class="wm wm-r" aria-hidden="true"></div>
   <div class="wrap">
     <div class="thead">
       <div><span class="eyebrow">גלריה</span><h2>רגעים מהבית</h2></div>
@@ -547,7 +563,8 @@ footer .cols{grid-template-columns:minmax(0,1fr)}
   </div>
 </section>
 
-<section class="band tint orders" id="order">
+<section class="band mark tint orders" id="order">
+  <div class="wm wm-l" aria-hidden="true"></div>
   <div class="wrap split rev">
     <div class="media">
       <img class="main" src="images/danish-coffee.webp" alt="פטיסייר אוכמניות על צלחת עץ לצד קפה, ושק קפה ברקע" loading="lazy" style="object-position:50% 60%">
@@ -571,7 +588,8 @@ footer .cols{grid-template-columns:minmax(0,1fr)}
   </div>
 </section>
 
-<section class="band" id="visit">
+<section class="band mark" id="visit">
+  <div class="wm wm-r" aria-hidden="true"></div>
   <div class="wrap">
     <div class="split visit-top">
       <div class="media"><img class="main" src="images/counter.webp" alt="הדלפק בבית של קפה" loading="lazy" style="aspect-ratio:5/4;object-position:50% 45%"></div>
@@ -631,7 +649,8 @@ footer .cols{grid-template-columns:minmax(0,1fr)}
   </div>
 </section>
 
-<section class="band alt faq" id="faq">
+<section class="band mark alt faq" id="faq">
+  <div class="wm wm-l" aria-hidden="true"></div>
   <div class="wrap">
     <div class="thead">
       <div><span class="eyebrow">שאלות</span><h2>שאלות נפוצות</h2></div>
@@ -668,7 +687,8 @@ footer .cols{grid-template-columns:minmax(0,1fr)}
   </div>
 </section>
 
-<section class="band closing">
+<section class="band mark closing">
+  <div class="wm wm-c" aria-hidden="true"></div>
   <div class="wrap">
     <h2>נתראה על קפה?</h2>
     <p>באים לשבת? לקחת הביתה? לחטוף קפה בדרך? פתוחים בשבילכם, בדרך הגליל 46 בראש פינה.</p>
@@ -962,6 +982,9 @@ footer .cols{grid-template-columns:minmax(0,1fr)}
     if (stagger) { const i = [...el.parentElement.children].indexOf(el); el.style.setProperty('--d', Math.min(i, 6) * .09 + 's'); }
     rvObs.observe(el);
   }));
+  /* the faint logo rises once the bottom of its section comes into view */
+  const wmObs = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('up'); wmObs.unobserve(en.target); } }), {rootMargin:'0px 0px -12% 0px'});
+  document.querySelectorAll('.wm').forEach(el => wmObs.observe(el));
   $('yr').textContent = N.date.getFullYear();
 }
 </script>
